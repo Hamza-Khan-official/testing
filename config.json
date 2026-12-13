@@ -3,7 +3,6 @@
   "features": {
     "new_dashboard": true,
     "dark_mode": false,
-    "beta_feature": false,
-    "bete_new":false
+    "beta_feature": false
   }
 }
