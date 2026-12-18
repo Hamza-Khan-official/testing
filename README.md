@@ -3,7 +3,7 @@
 ###### Pakistan
 ###### Russia
 ###### China
-###### Canada
+###### Canada and America
 ###### Italy
 ###### Germany
 ###### UK
