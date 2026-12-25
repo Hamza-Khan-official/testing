@@ -1,11 +1,14 @@
 ---
   name: Hello_Pipline
 
-  on: push
+  on:
+    push:
+      branches:
+        -main
 
   jobs:
     greet:
       runs-on: ubuntu-latest
       steps:
         - name: Say Hello
-          run: echo "Hello From Github Actions!"
+          run: echo "Hello From Github Actions! this files run because you use main"
