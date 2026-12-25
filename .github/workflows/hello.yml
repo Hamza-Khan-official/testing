@@ -1,5 +1,5 @@
 ---
-  name: Hello_Pipline
+  name: Test_Check
 
   on:
     push:
