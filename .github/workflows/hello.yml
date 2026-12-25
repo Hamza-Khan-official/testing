@@ -9,5 +9,5 @@
     greet:
       runs-on: ubuntu-latest
       steps:
-        - name: Say Hello
+        - name: Say Hello:
           run: echo "Hello From Github Actions! main push"
