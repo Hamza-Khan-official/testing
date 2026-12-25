@@ -2,8 +2,8 @@
 ###### This is Read Me Filea
 ###### Pakistan
 ###### Russia
-###### USA
-###### Canada
+###### China
+###### Canada and America
 ###### Italy
 ###### Germany
 ###### UK
