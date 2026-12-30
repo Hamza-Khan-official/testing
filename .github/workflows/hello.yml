@@ -12,3 +12,10 @@
       steps:
         - name: Say Hello
           run: echo "Hello From Github Actions!"
+
+  jobs:
+    check-1:
+      runs-on:  ubuntu-latest
+      steps:
+        - name: Check jobs
+          run: "Now All Good!"
