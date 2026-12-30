@@ -11,4 +11,4 @@
       runs-on: ubuntu-latest
       steps:
         - name: Say Hello
-          run: echo "Hello From Github Actions! this files run because you use main"
+          run: echo "Hello From Github Actions!"
